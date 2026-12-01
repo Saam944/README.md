@@ -1,2 +1,11 @@
-# README.md
-m a Biomedical Engineering student at the University of Waterloo.  Interests: Assistive technology, hardware design, predictive analytics, and custom AI agents.  Technical skills: Python, C++, MATLAB, Assembly, SolidWorks, data visualization, predictive modelling, workflow automation, and hardware integration.
+# Saam Lotfabadi
+
+I'm a Biomedical Engineering student at the University of Waterloo.
+
+### Interests
+Assistive technology · Hardware design · Predictive analytics · AI agents
+
+### Technical skills
+- **Programming:** Python, C++, MATLAB, Assembly
+- **Engineering:** SolidWorks, hardware integration
+- **Data & AI:** Modelling, visualization, automation
