@@ -3,9 +3,8 @@
 I'm a Biomedical Engineering student at the University of Waterloo.
 
 ### Interests
-Assistive technology · Hardware design · Predictive analytics · AI agents
+Predictive analytics · AI agents · Assistive technology · Hardware design
 
 ### Technical skills
-- **Programming:** Python, C++, MATLAB, Assembly
-- **Engineering:** SolidWorks, hardware integration
-- **Data & AI:** Modelling, visualization, automation
+- **Data & AI:** SQL, Python, data visualization, predictive modelling, model training, workflow automation
+- **Engineering:** C++, MATLAB, SolidWorks
